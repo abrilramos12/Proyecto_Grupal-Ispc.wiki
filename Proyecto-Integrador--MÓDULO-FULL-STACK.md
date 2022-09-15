@@ -1,16 +1,14 @@
 /Welcome to the Proyecto_Grupal-Ispc wiki!
 
-# Proyecto Integrador 
-# MÓDULO FULL STACK
-
-## PRELIMINARES	
+## PRELIMINARES
 Agrupaciones	
 Puesta en Marcha de ideas a desarrollar
  
 Luego de la realización del sincrónico de apertura de módulo ( 06/09/2022) se comenzó a intercambiar ideas sobre propuestas de  proyectos. De la lista de propuetas detallada debajo, se fue votando, y las dos opciones más elegidas fueron las que se presentaron el día 14/09 mediante el formulario destinado a tal fin.
 
 ## Lista de propuestas:
-### *Ideas de proyectos
+
+ *Ideas de proyectos
 
 1- Blog ISPC
 
