@@ -27,6 +27,7 @@ Luego de la realización del sincrónico de apertura de módulo ( 06/09/2022) se
 8- página para para buscar conciertos, y cuando toca el artista y donde👍
 
 9- una app que nos avisen a los que tenemos autos, si nuestro auto tuvo alguna aproximacion o forcejeo.👍
+
 10- Página Web Educativa- Informática para Escuela Primaria
 
 11- Web para armar menús semanales variados
