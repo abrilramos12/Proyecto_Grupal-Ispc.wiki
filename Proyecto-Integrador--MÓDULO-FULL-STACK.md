@@ -91,3 +91,21 @@ _Backend: _
 * Abstracción y Modularización en MVC
  (consultar los videos del Módulo Programador Full Stack - Backend: Libro de Introducción a la programación en python)
 
+Se debe subir todo el front al repositorio grupal, con merge en la rama main
+
+##  SPRINT 2
+Fecha Inicio = 17/10/2022 -  Fecha de Fin = 14/11/2022
+
+* Sitio funcional en hosting remoto de Sitio Institucional en WordPress (Este punto es para presentar al Empresa Ficticia que el grupo conforma, por lo que es parte indirecta del Proyecto. Pueden crear una sección en la Wiki con los registros de este sitio).
+
+_Frontend _
+* Funcionalidad con JavaScript
+  En subcarpeta (subdominio) y opcional linkeado al repositorio de GitHub/ GitHub Actions.
+
+_Backend: _
+* Script de la BD en MySQL
+* Consultas : Insert - Select - Update - JOIN
+* Modelo de Caso de Uso de cada modularización.(mínimo 1 CRUD y listado de movimientos/historial, por ejemplo)
+ 
+Entregable en gitHub para valorar rama main/master con 3 carpetas: front, Back y documentación.
+
