@@ -1,5 +1,16 @@
-* En el día de hoy 24/09/2022 a las 19:00 definimos:
+* En el día 24/09/2022 a las 19:00 definimos:
 # 1. Como trabajar con el documento IEEE830 usando git y github.
 # 2. Esbozamos la idea de proyecto.
 # 3. Intercambiamos ideas sobre la historia de usuario.
 # 4. Nos propusimos buscar páginas ya creadas de cursos para orientarnos sobre la idea del mapa del sitio.
+
+*En el día 7/10/2022 a las 18hs definimos:
+# 1. Revisamos documento IEEE830 para definir las historias de usuario.
+# 2. Definimos hacer una layout similar al de Open Bootcamp.
+# 3. Analizamos distintos ejemplos de documentos IEEE830 de otros softwares.
+
+*En el día 15/10/2022 a las 18hs definimos:
+#1. Definimos estructura/diseño del modelo vista controlador.
+#2. Definimos diagrama E/R de la base de datos.
+#3. Definimos armado de sidebar para utilizar en casi todas las vistas.
+#4. Definimos estructura a utilizar para escribir las historias de usuario.
