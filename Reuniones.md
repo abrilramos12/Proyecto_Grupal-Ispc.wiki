@@ -23,7 +23,7 @@
 4. Definimos estructura a utilizar para escribir las historias de usuario.
 
 
-## En el día 22/10/2022 nos reunimos a través de Meet:
+## En el día 22/10/2022 nos reunimos a las 18hs a través de Meet:
 
 1. Se hace lectura nuevamente del documento de Presentación de proyecto en Plataforma, ya que observamos le han realizado muchos cambios en la redacción de cada SPRINT. Para poder identificar cada uno de lo que tenemos de proyecto qué consideramos está cumplido y que no.
 2.  
