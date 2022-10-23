@@ -10,22 +10,21 @@
 
 ## En el día 7/10/2022 a las 18hs definimos:
 
-# 1. Revisamos documento IEEE830 para definir las historias de usuario.
-# 2. Definimos hacer una layout similar al de Open Bootcamp.
-# 3. Analizamos distintos ejemplos de documentos IEEE830 de otros softwares.
+1. Revisamos documento IEEE830 para definir las historias de usuario.
+2. Definimos hacer una layout similar al de Open Bootcamp.
+3. Analizamos distintos ejemplos de documentos IEEE830 de otros softwares.
 
 
 ## En el día 15/10/2022 a las 18hs definimos:
 
-#1. Definimos estructura/diseño del modelo vista controlador.
-#2. Definimos diagrama E/R de la base de datos.
-#3. Definimos armado de sidebar para utilizar en casi todas las vistas.
-#4. Definimos estructura a utilizar para escribir las historias de usuario.
+1. Definimos estructura/diseño del modelo vista controlador.
+2. Definimos diagrama E/R de la base de datos.
+3. Definimos armado de sidebar para utilizar en casi todas las vistas.
+4. Definimos estructura a utilizar para escribir las historias de usuario.
 
 
 ## En el día 22/10/2022 nos reunimos a través de Meet:
 
-#1. Se hace lectura nuevamente del documento de Presentación de proyecto en Plataforma, ya que observamos le han realizado muchos cambios en la redacción de cada SPRINT. Para poder identificar cada uno de lo que tenemos de proyecto qué consideramos está cumplido y que no.
-#2. 
-#3. 
-#4. Se propuso realizar reunión de Planificación último Sprint Martes 25/10, 22hs
+1. Se hace lectura nuevamente del documento de Presentación de proyecto en Plataforma, ya que observamos le han realizado muchos cambios en la redacción de cada SPRINT. Para poder identificar cada uno de lo que tenemos de proyecto qué consideramos está cumplido y que no.
+2.  
+3. Se propuso realizar reunión de Planificación último Sprint Martes 25/10, 22hs
