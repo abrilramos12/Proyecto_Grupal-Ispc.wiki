@@ -29,3 +29,11 @@
 2. Se propuso realizar reunión de Planificación último Sprint Martes 25/10, 22hs
 3. Se modificó los documento de los integrantes porque un integrante por razones personales deja de cursar la materia.
 4. Analizamos la idea de dividir en sub grupos para realizar las distintas tareas
+
+
+## En el día 25/10/2022 nos reunimos a las 22hs a través de Meet:
+
+1. Se hizo revisión del avance de proyecto
+2. Se identificaron tareas a completar, haciendo una planificación del último Sprint.
+3. Se acordó volver a reunirnos con avances y para resolver lo que requiera el equipo el próximo sábado 29/10/2022, 18 hs
+4. 
