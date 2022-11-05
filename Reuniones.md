@@ -44,3 +44,11 @@
 2. Se identificaron tareas a completar y se intercambiaron ideas/conociminetos entre miembros para poder completarlas
 3. Se intercambiaron ideas sobre Hosting necesario para publicar trabajo de Sistema de Gestion de Contenidos y de Programador FullStack
 4. 
+
+## En el día 05/11/2022 nos reunimos a las 19hs a través de Meet:
+
+1. Se hizo revisión del avance de proyecto
+2. Se identicaron tareas abiertas por realizar
+3. Se hizo lectura y prueba de CRUD
+4. Se intercambiaron ideas sobre desarrollo de Proyecto Integrador para CMS, en Wordpress
+5. Se acordó la realización de video para entrega de trabajo final
