@@ -36,14 +36,14 @@
 1. Se hizo revisión del avance de proyecto
 2. Se identificaron tareas a completar, haciendo una planificación del último Sprint.
 3. Se acordó volver a reunirnos con avances y para resolver lo que requiera el equipo el próximo sábado 29/10/2022, 18 hs
-4. 
+
 
 ## En el día 29/10/2022 nos reunimos a las 18hs a través de Meet:
 
 1. Se hizo revisión del avance de proyecto
 2. Se identificaron tareas a completar y se intercambiaron ideas/conociminetos entre miembros para poder completarlas
 3. Se intercambiaron ideas sobre Hosting necesario para publicar trabajo de Sistema de Gestion de Contenidos y de Programador FullStack
-4. 
+
 
 ## En el día 05/11/2022 nos reunimos a las 19hs a través de Meet:
 
@@ -52,3 +52,10 @@
 3. Se hizo lectura y prueba de CRUD
 4. Se intercambiaron ideas sobre desarrollo de Proyecto Integrador para CMS, en Wordpress
 5. Se acordó la realización de video para entrega de trabajo final
+
+## En el día 12/11/2022 nos reunimos a las 18hs a través de Meet:
+
+1. Se hizo revisión de proyecto FullStack.
+2. Se organizó la forma de hacer video solicitado para presentación de proyecto.
+3. Se hizo revisión de avance de proyecto portfolio grupal en Wordpress
+
